@@ -1,21 +1,38 @@
-# BELIEF WORLD — 信念之城
+# BELIEF WORLD · 信念之城
 
-A mobile-first browser city-building experience powered by belief coins.
+一个以“信念币”为唯一游戏货币的手机优先 3D 城市建设网页游戏。
 
-## Run
-Open `index.html` in a modern browser with an internet connection. Three.js is loaded from jsDelivr.
+## 当前版本
 
-## Publish with GitHub Pages
-1. Open **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then Save.
-4. After deployment, visit https://rrrtjfeng-art.github.io/city/
+- Three.js 实时 3D 城市：摩天楼、海湾、公园、道路与昼夜氛围。
+- 手机触控环视城市，支持滚轮缩放。
+- 静心计时：默认 30 分钟，可调整为 1–180 分钟。
+- 完成奖励：默认 10 信念币，可自行调整。
+- 信念商店：住宅、豪宅、购物中心、酒店、金融中心、博物馆、花园、体育馆、游艇、机场和观景塔。
+- 购买建筑后，会在城市场景中生成对应资产。
+- 原创电子氛围音由 Web Audio API 在浏览器中合成；点击声音按钮后启动。
+- 游戏进度保存在当前浏览器的 localStorage 中。
 
-## Game
-- Start a meditation session and choose a duration from 5 to 120 minutes.
-- Completing the selected duration grants 10 in-game belief coins.
-- Buy city landmarks and see them appear in the 3D city.
-- Progress is saved in this browser using localStorage.
-- Ambient electronic tones are synthesized in the browser after you enable sound.
+## 游玩
 
-This is an independent web experience, not an Unreal Engine build. Visual quality and frame rate adapt to the device and browser.
+1. 拖动画面环视城市，使用滚轮或触控缩放。
+2. 在“时间”面板设置静心时长和完成奖励。
+3. 完成计时后点击“领取信念币”。
+4. 在“商店”使用信念币购买建筑，扩展城市。
+5. 在“城市”面板查看资产、累计静心时间和调整画质。
+
+## GitHub Pages
+
+仓库已配置 GitHub Actions 自动部署。每次向 main 分支推送，都会触发 Pages 发布流程。
+
+预期网址：https://rrrtjfeng-art.github.io/city/
+
+首次启用 Pages 时，若 GitHub 要求确认发布来源，请在 Settings → Pages → Build and deployment 中选择 GitHub Actions。
+
+## 技术与设备说明
+
+- Three.js 通过 jsDelivr CDN 加载，需要联网。
+- 这是浏览器 WebGL 3D 项目，不是 Unreal Engine 5 项目。
+- 画面分辨率和帧率受手机 GPU、浏览器和散热能力影响；高画质设置可能增加耗电与发热。
+- 当前存档仅保存在本机浏览器，不提供云端同步。
+- 信念币是游戏内虚拟货币；计时完成由玩家自行确认，程序不会验证真实意识状态。
